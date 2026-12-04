@@ -15,6 +15,7 @@
 const button1 = document.getElementById("btn1");
 
 button1.addEventListener("click", () => {
+    alert("Button Clicked!");
     const body = document.body;
     body.style.backgroundColor = "black";
     body.stylecolor = "white";

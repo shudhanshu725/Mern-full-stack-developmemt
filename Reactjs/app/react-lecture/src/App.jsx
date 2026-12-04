@@ -3,8 +3,11 @@
 // import CompA from "./Topic-3 Props drilling/CompA"
 // import Home from "./Topic 4 Children Props/Home"
 // import Dialog from "./Topic 5 Synthetic event/Dialog";
-import Counter from "./Topic 6 State and useState/Counter";
+// import Counter1 from "./Topic 6 State and useState/Counter1";
+// import Counter2 from "./Topic 6 State and useState/Counter2";
+// import Layout from "./Topic 7 Conditional rendering/Layout";
 // import Home from "./Topic 1 Compnents/Home";
+import Counter from "./Topic 8 useRef/Counter";
 const App = () => {
   return (
     <div id="app">
@@ -13,6 +16,9 @@ const App = () => {
       {/* <Home /> */}
       {/* <Home /> */}
       {/* <Dialog /> */}
+      {/* <Counter1 />
+      <Counter2 /> */}
+      {/* <Layout /> */}
       <Counter />
     </div>
   );

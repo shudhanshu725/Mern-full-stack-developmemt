@@ -25,3 +25,20 @@ types
 2. functional component 
   - A simple javascript function return JSX 
   - recommended and most popular way in modern react
+
+
+
+
+
+
+
+
+
+
+
+useRef Hook : use Ref is hook used to store  mutable value that persist across re-render without triggering a re- render when updated
+
+const countRef = useRef(0) // initial value 0
+{
+  current : 0
+}

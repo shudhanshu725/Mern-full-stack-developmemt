@@ -18,7 +18,7 @@ button1.addEventListener("click", () => {
     alert("Button Clicked!");
     const body = document.body;
     body.style.backgroundColor = "black";
-    body.stylecolor = "white";
+    body.style.color = "white";
 }
 )
 
@@ -27,3 +27,9 @@ button1.addEventListener("dblclick", () => {
     body.style.backgroundColor = "white";
     body.style.color = "black";
 });
+
+
+
+
+
+

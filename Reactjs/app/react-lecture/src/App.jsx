@@ -13,7 +13,6 @@ import Products from "./Topic 10 Api call/Products";
 const App = () => {
   return (
     <div id="app">
-      <h1>App Component</h1>
       {/* Here we are using Home component inside App component. This is called Component composition. */}
       {/* <Home /> */}
       {/* <Home /> */}

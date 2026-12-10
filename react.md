@@ -36,9 +36,13 @@ types
 
 
 
-useRef Hook : use Ref is hook used to store  mutable value that persist across re-render without triggering a re- render when updated
+## useRef Hook :
+ use Ref is hook used to store  mutable value that persist across re-render without triggering a re- render when updated
 
 const countRef = useRef(0) // initial value 0
 {
   current : 0
 }
+
+## Higher order component 
+HOC (higher order compoenent ) is a type of component which accept a component and must return enhanced component (abother component ) is known as higher order component.

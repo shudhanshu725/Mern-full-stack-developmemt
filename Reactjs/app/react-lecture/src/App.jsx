@@ -9,7 +9,8 @@
 // import Home from "./Topic 1 Compnents/Home";
 // import Counter from "./Topic 8 useRef/Counter";
 // import Home from "./Topic 9 useEffect Hook/Home";
-import Products from "./Topic 10 Api call/Products";
+// import Products from "./Topic 10 Api call/Products";
+import Parent from "./Topic 11 React Optimization/Parent";
 const App = () => {
   return (
     <div id="app">
@@ -22,7 +23,8 @@ const App = () => {
       {/* <Layout /> */}
       {/* <Counter /> */}
       {/* <Home /> */}
-      <Products />
+      {/* <Products /> */}
+      <Parent />
     </div>
   );
 };

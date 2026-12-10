@@ -4,7 +4,6 @@ import Child2 from "./Child2";
 
 function Parent() {
     const [count, setCount] = useState(0);
-
     return (
         <>
             <div>
@@ -13,7 +12,7 @@ function Parent() {
             </div>
 
             <div>
-                <Child1 />
+                <Child1 count={count} />
                 <Child2 />
             </div>
         </>

@@ -1,8 +1,8 @@
 import React from 'react';
-function Child1() {
+function Child1({ count }) {
     console.log("Child1 Rendered");
     return (
-        <h2>Child 1</h2>
+        <h2>Child 1: {count}</h2>
     )
 }
 

@@ -1,28 +1,22 @@
-import { useState, useMemo } from "react";
+import react from "react";
+import {useState} from "react";
 import Child1 from "./Child1";
 import Child2 from "./Child2";
 
-function Parent() {
+const Parent = () => {
   const [count, setCount] = useState(0);
-  const user = useMemo(() => {
-    return {
-      name: "Rahul",
-      age: 25,
-    };
-  }, []);
-  return (
-    <>
-      <div>
-        <h1>Count : {count}</h1>
-        <button onClick={() => setCount(count + 1)}>Add</button>
-      </div>
+    console.log("Parent Rendered");
+  const name="Shudhanshu";
 
-      <div>
-        <Child1 count={count} />
-        <Child2 user={user} />
-      </div>
-    </>
-  );
+  return(
+    <div>
+      <h1>Parent Component</h1>
+      <h2>Count: {count}</h2>
+      <button onClick={() => setCount(count + 1)}>Increment Count</button>
+      <Child1 count={count} />
+      <Child2 name={name} />
+    </div>
+  )
 }
 
 export default Parent;

@@ -1,11 +1,11 @@
 import React from 'react';
 
-const Child2 = ({ user }) => {
+const Child2 = React.memo(({ name }) => {
     console.log("Child2 Rendered");
     return (
-        <h2>Child 2: {user.name}</h2>
+        <h2>Child 2: {name}</h2>
     )
-};
+});
 
 
 
@@ -16,4 +16,4 @@ const Child2 = ({ user }) => {
 //     )
 // }
 
-export default React.memo(Child2);
+export default Child2;
